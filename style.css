@@ -155,3 +155,20 @@ height:220px;
 }
 
 }
+/* Booking Form */
+
+#booking{
+background:#f8f9fa;
+}
+
+#booking .form-control,
+#booking .form-select{
+padding:12px;
+border-radius:10px;
+}
+
+#booking button{
+padding:12px 35px;
+border-radius:50px;
+font-weight:bold;
+}
