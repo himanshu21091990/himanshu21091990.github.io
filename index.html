@@ -321,7 +321,7 @@ Request a Quote
 
 </div>
 
-</form>
+<form onsubmit="sendWhatsApp(); return false;">
 
 </div>
 
@@ -391,6 +391,36 @@ Noida Extension, Uttar Pradesh, India
 <!-- Bootstrap -->
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function sendWhatsApp(){
+
+let name=document.querySelector('input[placeholder="Full Name"]').value;
+let phone=document.querySelector('input[placeholder="Mobile Number"]').value;
+let email=document.querySelector('input[placeholder="Email Address"]').value;
+let event=document.querySelector('select').value;
+let date=document.querySelector('input[type="date"]').value;
+let guests=document.querySelector('input[placeholder="Expected Guests"]').value;
+let message=document.querySelector('textarea').value;
+
+let text=`*New Booking Enquiry*%0A%0A
+*Name:* ${name}%0A
+*Phone:* ${phone}%0A
+*Email:* ${email}%0A
+*Event:* ${event}%0A
+*Date:* ${date}%0A
+*Guests:* ${guests}%0A
+*Message:* ${message}`;
+
+window.open("https://wa.me/919718974951?text="+text,"_blank");
+
+}
+</script>
+
+</body>
+
+</html>
 
 </body>
 
